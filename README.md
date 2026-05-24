@@ -1,6 +1,6 @@
 # Product Management Test
 
-Repository: https://github.com/devanshi2023/product-management-test.git
+Repository: https://github.com/devanshi2023/product-management-coalition-technologies-test.git
 
 This is a Laravel product management test project. It allows users to add and edit products using Ajax. Product data is saved in a JSON file.
 
